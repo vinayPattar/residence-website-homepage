@@ -20,13 +20,13 @@ const Header = () => {
         </div>
 
         <div className=' gap-12 ml-30 flex items-center justify-around'>
-          <p className='font-semibold text-gray-600 text-md hover:opacity-70'>Home</p>
-          <p className='font-semibold text-gray-600 text-md hover:opacity-70'>Services</p>
-          <p className='font-semibold text-gray-600 text-md hover:opacity-70'>Projects</p>
-          <p className='font-semibold text-gray-600 text-md hover:opacity-70'>Why Agasa</p>
-          <p className='font-semibold text-gray-600 text-md hover:opacity-70'>Events</p>
-          <p className='font-semibold text-gray-600 text-md hover:opacity-70'>Blogs</p>
-          <p className='font-semibold text-gray-600 text-md hover:opacity-70'>Contact Us</p>
+          <p className='font-semibold text-gray-800 opacity-80 cursor-pointer text-md hover:opacity-100'>Home</p>
+          <p className='font-semibold text-gray-800 opacity-80 cursor-pointer text-md hover:opacity-100'>Services</p>
+          <p className='font-semibold text-gray-800 opacity-80 cursor-pointer text-md hover:opacity-100'>Projects</p>
+          <p className='font-semibold text-gray-800 opacity-80 cursor-pointer text-md hover:opacity-100'>Why Agasa</p>
+          <p className='font-semibold text-gray-800 opacity-80 cursor-pointer text-md hover:opacity-100'>Events</p>
+          <p className='font-semibold text-gray-800 opacity-80 cursor-pointer text-md hover:opacity-100'>Blogs</p>
+          <p className='font-semibold text-gray-800 opacity-80 cursor-pointer text-md hover:opacity-100'>Contact Us</p>
         </div>
 
 

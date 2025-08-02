@@ -44,17 +44,17 @@ const Hero = () => {
                   <FaRegUser className="text-black ml-2" />
                   <input placeholder='Name' className="text-sm font-medium p-2 bg-transparent outline-none" />
                 </div>
-                <div className="bg-white/70 backdrop-blur-lg w-70 ml-10 h-10 mt-6 flex items-center rounded-lg shadow-md">
+                <div className="bg-white/70 backdrop-blur-lg  w-70 ml-10 h-10 mt-6 flex items-center rounded-lg shadow-md">
                   <BiPhone className="text-black ml-2" />
                   <input placeholder='Phone number' className="text-sm font-medium p-2 bg-transparent outline-none" />
                 </div>
-                <div className="bg-white/70 backdrop-blur-lg w-70 ml-10 h-10 mt-6 flex items-center rounded-lg shadow-md">
+                <div className="bg-white/70 backdrop-blur-lg  w-70 ml-10 h-10 mt-6 flex items-center rounded-lg shadow-md">
                   <MdEmail className="text-black ml-2" />
                   <input placeholder='Email' className="text-sm font-medium p-2 bg-transparent outline-none" />
                 </div>
-                <div className="bg-white/70 backdrop-blur-lg w-70 ml-10 h-10 mt-6 flex items-center rounded-lg shadow-md">
+                <div className="bg-white/70 backdrop-blur-lg  w-70 ml-10 h-10 mt-6 flex items-center rounded-lg shadow-md">
                   <IoLocationOutline className="text-black ml-2" />
-                  <input placeholder='Location of your plot' className="text-sm font-medium p-2 bg-transparent outline-none" />
+                  <input placeholder='Location of your plot' className="text-sm font-medium p-2  outline-none" />
                 </div>
               </div>
 
@@ -93,7 +93,7 @@ const Hero = () => {
         </div>
       </div>
 
-      <div className='relative bottom-45 gap-4 flex items-center justify-center'>
+      <div className='relative bottom-45 gap-10 flex items-center justify-center'>
         <div
           className='border-white border-2 rounded-full p-5 bg-white/30 cursor-pointer'
           onClick={() =>
