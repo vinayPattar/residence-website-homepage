@@ -26,7 +26,7 @@ const Header = () => {
           <p className='font-semibold text-gray-800 opacity-80 cursor-pointer text-md hover:opacity-100'>Why Agasa</p>
           <p className='font-semibold text-gray-800 opacity-80 cursor-pointer text-md hover:opacity-100'>Events</p>
           <p className='font-semibold text-gray-800 opacity-80 cursor-pointer text-md hover:opacity-100'>Blogs</p>
-          <p className='font-semibold text-gray-800 opacity-80 cursor-pointer text-md hover:opacity-100'>Contact Us</p>
+          <p className='font-semibold text-gray-z800 opacity-80 cursor-pointer text-md hover:opacity-100'>Contact Us</p>
         </div>
 
 
